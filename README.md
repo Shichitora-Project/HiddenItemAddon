@@ -17,9 +17,9 @@ Minecraft Bedrock Edition向けの「隠しアイテム」に特化した外部�
 2. 新たに**別Edition**や**削除された**アイテムやブロックを再現して追加します。
 3. 独自のコマンドを追加します。
    - **/getnbtitem**: NBT改変限定の隠しアイテムを追加します。
-     * 構文: `/getnbtitem <"selector:string"> <nbtitem:string>`
+     * 構文: `/getnbtitem <selector:player> <nbtitem:string>`
    - **/gethiddenitem**: NBTアイテム以外のGiveで出せない隠しアイテムを出せます。
-     * 構文: `/gethiddenitem <"selector:string"> <hiddenitem:string>`
+     * 構文: `/gethiddenitem <selector:player> <hiddenitem:string>`
    - **/summonhiddenmob**: 隠しエンティティを召喚します。
      * 構文: `/summonhiddenmob <hiddenmob:string> <xyz:float|option>`
    - **/hiddenplace**: 隠し建造物を生成します。
@@ -27,16 +27,11 @@ Minecraft Bedrock Edition向けの「隠しアイテム」に特化した外部�
    - **/sethiddenblock**: 隠しブロックを設置します。
      * 構文: `/sethiddenblock <hiddenblock:string> <xyz:float|option>`
    - **/lore**: 手に持っているアイテムの説明文を編集します。
-     * 構文: `/lore [set/clear] <string:string|option>`
+     * 構文: `/lore <selector:player> [set/clear] <string:string|option>`
    - **/name**: エンティティの名前を強制的に変更します。
      * 構文: `/name <entity:target> <string:string>`
    - **/remove**: エンティティの存在を消します。
      * 構文: `/remove <entity:target>`
-
-   ※まだありますが、めんどくさいので省きます。
-   
-   ※追加されたコマンドは`sctr`の名前空間でも追加しています。
-
 4. 統合版にはない、隠しパーティクルや、隠しエンティティを追加します。
 5. カスタムディメンションを追加します。
 6. Giveなどのコマンドの変換に隠しアイテムを追加します。
@@ -45,7 +40,7 @@ Minecraft Bedrock Edition向けの「隠しアイテム」に特化した外部�
 
 # バージョン
 
-`Minecraft Bedrock Edition 26.50+`と`BetaAPI`が必須です。
+`Minecraft Bedrock Edition 26.50+`が必須です。
 
 ---
 
