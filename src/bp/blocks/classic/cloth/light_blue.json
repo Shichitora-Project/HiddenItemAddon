@@ -1,0 +1,28 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "minceraft:light_blue_cloth",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.light_blue_cloth.name",
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.block"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "light_blue_wool_classic",
+          "render_method": "blend"
+        }
+      }
+    }
+  }
+}

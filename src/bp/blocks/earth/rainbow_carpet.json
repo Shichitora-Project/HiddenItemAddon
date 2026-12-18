@@ -1,0 +1,48 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mcearth:rainbow_carpet"
+    },
+    "components": {
+      "minecraft:display_name": "tile.rainbow_carpet.name",
+      "minecraft:flammable": true,
+      "minecraft:geometry": "geometry.carpet",
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "rainbow_wool_2",
+          "render_method": "blend"
+        },
+        "down": {
+          "texture": "rainbow_wool_3",
+          "render_method": "blend"
+        },
+        "south": {
+          "texture": "rainbow_wool_red",
+          "render_method": "blend"
+        },
+        "north": {
+          "texture": "rainbow_wool_purple",
+          "render_method": "blend"
+        },
+        "west": {
+          "texture": "rainbow_wool_4",
+          "render_method": "blend"
+        },
+        "east": {
+          "texture": "rainbow_wool",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 1, 16]
+      },
+      "minecraft:selection_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 1, 16]
+      },
+      "minecraft:light_emission": 0
+    }
+  }
+}

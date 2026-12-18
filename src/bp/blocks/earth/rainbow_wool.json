@@ -1,0 +1,19 @@
+{
+  "format_version": "1.17.3",
+  "minecraft:block": {
+    "description": {
+      "identifier": "mcearth:rainbow_wool",
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:block_light_emission": 0,
+      "minecraft:destroy_time": 1,
+      "minecraft:explosion_resistance": 10,
+      "minecraft:friction": 0.6,
+      "minecraft:flammable": {
+        "flame_odds": 0,
+        "burn_odds": 0
+      }
+    }
+  }
+}

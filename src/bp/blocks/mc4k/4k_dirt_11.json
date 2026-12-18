@@ -1,0 +1,40 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "minecraft4k:4k_dirt_11",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "",
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0
+      },
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      },
+      "minecraft:geometry": "geometry.block",
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "dirt_11_top",
+          "render_method": "blend_to_opaque"
+        },
+        "down": {
+          "texture": "dirt_11_bottom",
+          "render_method": "blend_to_opaque"
+        },
+        "*": {
+          "texture": "dirt_11_side",
+          "render_method": "blend_to_opaque"
+        }
+      },
+      "minecraft:destruction_particles": {
+        "texture": "unknown"
+      }
+    }
+  }
+}
