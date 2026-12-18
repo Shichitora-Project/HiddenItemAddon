@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.20",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minceraft:one_rose",
+      "category": "nature"
+    },
+    "components": {
+      "minecraft:hand_equipped": false,
+      "minecraft:max_stack_size": 64,
+      "minecraft:foil": false,
+      "minecraft:stack_by_data": true,
+      "minecraft:icon": {
+        "texture": "one_rose"
+      },
+      "minecraft:display_name": {
+        "value": "item.minceraft:one_rose.name"
+      },
+      "minecraft:block_placer": {
+        "block": "minceraft:one_rose_block",
+        "replace_block_item": true,
+        "use_on": ["minecraft:grass_block", "minecraft:dirt"]
+      }
+    }
+  }
+}

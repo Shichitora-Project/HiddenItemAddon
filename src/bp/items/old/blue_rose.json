@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.20",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minceraft:blue_rose",
+      "category": "nature"
+    },
+    "components": {
+      "minecraft:hand_equipped": false,
+      "minecraft:max_stack_size": 64,
+      "minecraft:foil": false,
+      "minecraft:stack_by_data": true,
+      "minecraft:icon": {
+        "texture": "blue_rose"
+      },
+      "minecraft:display_name": {
+        "value": "item.minceraft:blue_rose.name"
+      },
+      "minecraft:block_placer": {
+        "block": "minceraft:blue_rose_block",
+        "replace_block_item": true,
+        "use_on": ["minecraft:grass_block", "minecraft:dirt"]
+      }
+    }
+  }
+}
