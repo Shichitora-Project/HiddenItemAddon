@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.20",
+  "minecraft:item": {
+    "description": {
+      "identifier": "item:nether_sprouts",
+      "category": "nature"
+    },
+    "components": {
+      "minecraft:hand_equipped": false,
+      "minecraft:max_stack_size": 64,
+      "minecraft:foil": false,
+      "minecraft:stack_by_data": true,
+      "minecraft:icon": {
+        "texture": "old_nether_sprouts"
+      },
+      "minecraft:display_name": {
+        "value": "tile.old_nether_sprouts.name"
+      },
+      "minecraft:block_placer": {
+        "block": "minecraft:nether_sprouts",
+        "replace_block_item": true
+      }
+    }
+  }
+}

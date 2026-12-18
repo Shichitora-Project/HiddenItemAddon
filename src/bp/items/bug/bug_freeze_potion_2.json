@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.20",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minceraft:freeze_potion_2",
+      "menu_category": {
+        "category": "none",
+        "is_hidden_in_commands": true
+      }
+    },
+    "components": {
+      "minecraft:hand_equipped": false,
+      "minecraft:glint": false,
+      "minecraft:stack_by_data": true,
+      "minecraft:max_stack_size": 1,
+      "minecraft:display_name": {
+        "value": "potion.freezing.name\n§9potion.freezing I (1:30)"
+      },
+      "minecraft:food": {
+        "nutrition": 0,
+        "saturation_modifier": "0",
+        "can_always_eat": true
+      },
+      "minecraft:use_animation": "drink",
+      "minecraft:use_duration": 32
+    }
+  }
+}

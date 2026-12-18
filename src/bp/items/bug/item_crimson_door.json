@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.20",
+  "minecraft:item": {
+    "description": {
+      "identifier": "item:crimson_door",
+      "category": "nature"
+    },
+    "components": {
+      "minecraft:hand_equipped": false,
+      "minecraft:max_stack_size": 64,
+      "minecraft:foil": false,
+      "minecraft:stack_by_data": true,
+      "minecraft:icon": {
+        "texture": "item:crimson_door"
+      },
+      "minecraft:display_name": {
+        "value": "tile.crimson_door.name"
+      },
+      "minecraft:block_placer": {
+        "block": "minecraft:crimson_door",
+        "replace_block_item": true
+      }
+    }
+  }
+}

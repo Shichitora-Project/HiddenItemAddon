@@ -1,0 +1,22 @@
+{
+  "format_version": "1.20.20",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minceraft:shrub_lce",
+      "category": "nature"
+    },
+    "components": {
+      "minecraft:hand_equipped": false,
+      "minecraft:max_stack_size": 64,
+      "minecraft:foil": false,
+      "minecraft:stack_by_data": true,
+      "minecraft:icon": {
+        "texture": "minceraft:shrub_lce"
+      },
+      "minecraft:block_placer": {
+        "block": "minceraft:shrub_block",
+        "replace_block_item": true
+      }
+    }
+  }
+}
