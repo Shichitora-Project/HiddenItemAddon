@@ -1,0 +1,17 @@
+{
+  "namespace": "start",
+
+  "version/label": {
+    "text": "#text",
+    "bindings": [
+      {
+        "binding_name": "#version"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "('Addon v2.3.0 | ' + 'Minecraft v1.' + (('§z' + #version) - 'v'))",
+        "target_property_name": "#text"
+      }
+    ]
+  }
+}

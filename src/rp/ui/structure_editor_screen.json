@@ -1,0 +1,192 @@
+{
+  "namespace": "structure_editor",
+
+  "button_panel_wrapper@structure_editor.button_panel_wrapper": {
+    "type": "image",
+    "texture": "textures/ui/recipe_back_panel",
+    "layer": 2,
+    "offset": [ 0, 2 ],
+    "controls": [
+      {
+        "panel": {
+          "type": "panel",
+          "size": [ "100% - 6px", "100% - 6px" ],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "controls": [
+            {
+              "divider": {
+                "type": "panel",
+                "size": [ "4px", "100%" ],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left"
+              }
+            },
+            {
+              "save_panel@structure_editor.save_button_panel": {
+                "layer": 3
+              }
+            },
+            {
+              "corner_panel@structure_editor.corner_button_panel": {
+                "layer": 3
+              }
+            },
+            {
+              "load_panel@structure_editor.load_button_panel": {
+                "layer": 3
+              }
+            },
+            {
+              "3d_export_panel@structure_editor.3d_export_button_panel": {
+                "layer": 3
+              }
+            },
+            {
+              "data_panel@structure_editor.data_button_panel": {
+                "layer": 3
+              }
+            },
+            {
+              "how_to_play_button@structure_editor.help_button_panel": {
+                "layer": 3
+              }
+            },
+            {
+              "end_divider": {
+                "type": "panel",
+                "size": [ "4px", "100%" ],
+                "anchor_from": "top_right",
+                "anchor_to": "top_right"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "mode_dropdown_content@settings_common.option_radio_dropdown_group": {
+    "$show_option_label": false,
+    "$radio_buttons": [
+      {
+        "structure_save_mode@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#structure_save_mode",
+          "$radio_label_text|default": "structure_block.mode.save"
+        }
+      },
+      {
+        "structure_load_mode@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#structure_load_mode",
+          "$radio_label_text|default": "structure_block.mode.load"
+        }
+      },
+      {
+        "structure_data_mode@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#structure_data_mode",
+          "$radio_label_text": "structure_block.mode.data"
+        }
+      },
+      {
+
+        "structure_corner_mode@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#structure_corner_mode",
+          "$radio_label_text": "structure_block.mode.corner"
+        }
+      },
+      {
+        "structure_3d_export_mode@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#structure_3d_export_mode",
+          "$radio_label_text": "structure_block.mode.export"
+        }
+      },
+      {
+        "structure_invalid_mode@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#structure_invalid_mode",
+          "$radio_label_text": "structure_block.mode.invalid"
+        }
+      },
+      {
+        "structure_none_mode@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#structure_none_mode",
+          "$radio_label_text": "structure_block.mode.none"
+        }
+      }
+    ]
+  },
+
+  "scroll_panel_content": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "size": [ "100% - 4px", "100%c" ],
+    "offset": [ 2, 0 ],
+    "controls": [
+      {
+        "content_stack_panel": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "size": [ "100% - 4px", "100%c" ],
+          "controls": [
+            {
+              "base_offset": {
+                "type": "panel",
+                "size": [ "100%", 2 ]
+              }
+            },
+            {
+              "mode_panel@structure_editor.mode_panel": {}
+            },
+            {
+              "mode_panel_offset": {
+                "type": "panel",
+                "size": [ "100%", 2 ]
+              }
+            },
+            {
+              "3d_export_mode_panel@structure_editor.3d_export_mode_panel": {
+              }
+            },
+            {
+              "save_mode_panel@structure_editor.save_mode_panel": {
+              }
+            },
+            {
+              "load_mode_panel@structure_editor.load_mode_panel": {
+              }
+            },
+            {
+              "data_mode_panel@structure_editor.data_mode_panel": {
+              }
+            },
+            {
+              "corner_mode_panel@structure_editor.corner_mode_panel": {
+              }
+            },
+            {
+              "base_mode_offset": {
+                "type": "panel",
+                "size": [ "100%", 2 ]
+              }
+            },
+            {
+              "show_bounding_box@structure_editor.show_bounding_box_panel": {}
+            },
+            {
+              "show_bounding_box_offset": {
+                "type": "panel",
+                "size": [ "100%", 2 ]
+              }
+            },
+            {
+              "offset_2": {
+                "type": "panel",
+                "size": [ "100%", 2 ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "trade_toggle": {
+    "$toggle_enabled_binding_name": "",
+    "$toggle_enabled_binding_condition": "always",
+    "$unchecked_control": "trade2.trade_toggle_unchecked",
+    "$checked_control": "trade2.trade_toggle_checked",
+    "$unchecked_locked_control": "trade2.trade_toggle_unchecked",
+    "$unchecked_locked_hover_control": "trade2.toggle_unchecked_hover",
+    "$checked_locked_control": "trade2.trade_toggle_checked",
+    "$checked_locked_hover_control": "trade2.toggle_checked_hover",
+    "property_bag": { "#collection_name": "trade2_result_item" },
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.container_auto_place",
+        "mapping_type": "double_pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "button.container_auto_place",
+        "mapping_type": "double_pressed"
+      }
+    ]
+  },
+  "tier_stack_panel": { "bindings": [] },
+  "hover_button": { "bindings": [] },
+  "arrow_holder/arrow_image": { "bindings": [] },
+  "arrow_holder": {
+    "modifications": [{ "control_name": "lock_image", "operation": "remove" }]
+  },
+  "alpha_1": {
+    "anim_type": "alpha",
+    "from": 0,
+    "to": 0,
+    "duration": 15,
+    "next": "@trade2.alpha_2"
+  },
+  "alpha_2": {
+    "anim_type": "alpha",
+    "from": 0,
+    "to": 1,
+    "duration": 0.2
+  },
+  "left_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [{ "search_items@search_items": {} }]
+      }
+    ]
+  }
+}

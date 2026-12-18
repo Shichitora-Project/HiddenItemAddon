@@ -1,0 +1,50 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "隠しアイテムアドオンRP | v2.3.1",
+        "description": "Minecraftの隠し要素を全て楽しむことができるようにするアドオン\n制作者：七虎なる\nサポートしている別アドオン：Another Furniture Add-onおよびMusic on the Move Add-on",
+        "uuid": "88635ec9-572e-4b1b-9650-98e610b8feb3",
+        "version": [
+            2,
+            3,
+            1
+        ],
+        "min_engine_version": [
+            1,
+            26,
+            50
+        ],
+        "vanilla": [
+            1,
+            12,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "description": "Minecraftの隠し要素を全て楽しむことができるようにするアドオン\n制作者：七虎なる\nサポートしている別アドオン：Another Furniture Add-onおよびMusic on the Move Add-on",
+            "type": "resources",
+            "uuid": "4faeeccd-afcf-43c9-9a7d-20d5d2aee2ec",
+            "version": [
+                2,
+                3,
+                1
+            ]
+        }
+    ],
+    "subpacks": [
+      {
+        "folder_name": "support_photo_on",
+        "name": "写真のテクスチャに対応する。",
+        "memory_tier": 1
+      },
+      {
+        "folder_name": "support_photo_off",
+        "name": "写真のテクスチャに対応しない。",
+        "memory_tier": 2
+      }
+    ],
+    "metadata": {
+        "product_type": "addon"
+    }
+}

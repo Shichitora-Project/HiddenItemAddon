@@ -1,0 +1,881 @@
+{
+  "format_version": "1.16.100",
+  "null:null": {
+    "textures": {
+      "up": "null",
+      "down": "null",
+      "south": "null",
+      "north": "null",
+      "west": "null",
+      "east": "null"
+    },
+    "sound": "stone"
+  },
+  "minceraft:mod_ore": {
+    "textures": {
+      "up": "mod_ore",
+      "down": "mod_ore",
+      "south": "mod_ore",
+      "north": "mod_ore",
+      "west": "mod_ore",
+      "east": "mod_ore"
+    },
+    "sound": "stone"
+  },
+  "minceraft:mysterious_frame": {
+    "textures": {
+      "up": "deepBlock",
+      "down": "deepdown",
+      "south": "deepside",
+      "north": "deepside",
+      "west": "deepside",
+      "east": "deepside"
+    },
+    "sound": "stone"
+  },
+  "minceraft:mysterious_frame_slot": {
+    "textures": {
+      "up": "deepup",
+      "down": "deepdown",
+      "south": "deepside",
+      "north": "deepside",
+      "west": "deepside",
+      "east": "deepside"
+    },
+    "sound": "stone"
+  },
+  "minceraft:netherreactor1": {
+    "textures": {
+      "up": "core1",
+      "down": "core1",
+      "south": "core1",
+      "north": "core1",
+      "west": "core1",
+      "east": "core1"
+    },
+    "sound": "stone"
+  },
+  "minceraft:netherreactor2": {
+    "textures": {
+      "up": "core2",
+      "down": "core2",
+      "south": "core2",
+      "north": "core2",
+      "west": "core2",
+      "east": "core2"
+    },
+    "sound": "stone"
+  },
+  "minceraft:debug": {
+    "textures": {
+      "up": "debug",
+      "down": "debug",
+      "south": "debug",
+      "north": "debug",
+      "west": "debug",
+      "east": "debug"
+    },
+    "sound": "stone"
+  },
+  "minceraft:debug2": {
+    "textures": {
+      "up": "debug2",
+      "down": "debug2",
+      "south": "debug2",
+      "north": "debug2",
+      "west": "debug2",
+      "east": "debug2"
+    },
+    "sound": "stone"
+  },
+  "minceraft:smooth_stone_brick": {
+    "textures": {
+      "up": "smooth_sb",
+      "down": "smooth_sb",
+      "south": "smooth_sb",
+      "north": "smooth_sb",
+      "west": "smooth_sb",
+      "east": "smooth_sb"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_0": {
+    "textures": {
+      "up": "edunumber0",
+      "down": "edunumber0",
+      "south": "edunumber0",
+      "north": "edunumber0",
+      "west": "edunumber0",
+      "east": "edunumber0"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_1": {
+    "textures": {
+      "up": "edunumber1",
+      "down": "edunumber1",
+      "south": "edunumber1",
+      "north": "edunumber1",
+      "west": "edunumber1",
+      "east": "edunumber1"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_2": {
+    "textures": {
+      "up": "edunumber2",
+      "down": "edunumber2",
+      "south": "edunumber2",
+      "north": "edunumber2",
+      "west": "edunumber2",
+      "east": "edunumber2"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_3": {
+    "textures": {
+      "up": "edunumber3",
+      "down": "edunumber3",
+      "south": "edunumber3",
+      "north": "edunumber3",
+      "west": "edunumber3",
+      "east": "edunumber3"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_4": {
+    "textures": {
+      "up": "edunumber4",
+      "down": "edunumber4",
+      "south": "edunumber4",
+      "north": "edunumber4",
+      "west": "edunumber4",
+      "east": "edunumber4"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_5": {
+    "textures": {
+      "up": "edunumber5",
+      "down": "edunumber5",
+      "south": "edunumber5",
+      "north": "edunumber5",
+      "west": "edunumber5",
+      "east": "edunumber5"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_6": {
+    "textures": {
+      "up": "edunumber6",
+      "down": "edunumber6",
+      "south": "edunumber6",
+      "north": "edunumber6",
+      "west": "edunumber6",
+      "east": "edunumber6"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_7": {
+    "textures": {
+      "up": "edunumber7",
+      "down": "edunumber7",
+      "south": "edunumber7",
+      "north": "edunumber7",
+      "west": "edunumber7",
+      "east": "edunumber7"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_8": {
+    "textures": {
+      "up": "edunumber8",
+      "down": "edunumber8",
+      "south": "edunumber8",
+      "north": "edunumber8",
+      "west": "edunumber8",
+      "east": "edunumber8"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_9": {
+    "textures": {
+      "up": "edunumber9",
+      "down": "edunumber9",
+      "south": "edunumber9",
+      "north": "edunumber9",
+      "west": "edunumber9",
+      "east": "edunumber9"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_add": {
+    "textures": {
+      "up": "edunumberadd",
+      "down": "edunumberadd",
+      "south": "edunumberadd",
+      "north": "edunumberadd",
+      "west": "edunumberadd",
+      "east": "edunumberadd"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_decimalcomma": {
+    "textures": {
+      "up": "edunumberdecimalcomma",
+      "down": "edunumberdecimalcomma",
+      "south": "edunumberdecimalcomma",
+      "north": "edunumberdecimalcomma",
+      "west": "edunumberdecimalcomma",
+      "east": "edunumberdecimalcomma"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_decimaldot": {
+    "textures": {
+      "up": "edunumberdecimaldot",
+      "down": "edunumberdecimaldot",
+      "south": "edunumberdecimaldot",
+      "north": "edunumberdecimaldot",
+      "west": "edunumberdecimaldot",
+      "east": "edunumberdecimaldot"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_divide": {
+    "textures": {
+      "up": "edunumberdivide",
+      "down": "edunumberdivide",
+      "south": "edunumberdivide",
+      "north": "edunumberdivide",
+      "west": "edunumberdivide",
+      "east": "edunumberdivide"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_equals": {
+    "textures": {
+      "up": "edunumberequals",
+      "down": "edunumberequals",
+      "south": "edunumberequals",
+      "north": "edunumberequals",
+      "west": "edunumberequals",
+      "east": "edunumberequals"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_lessthan": {
+    "textures": {
+      "up": "edunumberlessthan",
+      "down": "edunumberlessthan",
+      "south": "edunumberlessthan",
+      "north": "edunumberlessthan",
+      "west": "edunumberlessthan",
+      "east": "edunumberlessthan"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_multiply": {
+    "textures": {
+      "up": "edunumbermultiply",
+      "down": "edunumbermultiply",
+      "south": "edunumbermultiply",
+      "north": "edunumbermultiply",
+      "west": "edunumbermultiply",
+      "east": "edunumbermultiply"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_over": {
+    "textures": {
+      "up": "edunumberover",
+      "down": "edunumberover",
+      "south": "edunumberover",
+      "north": "edunumberover",
+      "west": "edunumberover",
+      "east": "edunumberover"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_percentage": {
+    "textures": {
+      "up": "edunumberpercentage",
+      "down": "edunumberpercentage",
+      "south": "edunumberpercentage",
+      "north": "edunumberpercentage",
+      "west": "edunumberpercentage",
+      "east": "edunumberpercentage"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_pi": {
+    "textures": {
+      "up": "edunumberpi",
+      "down": "edunumberpi",
+      "south": "edunumberpi",
+      "north": "edunumberpi",
+      "west": "edunumberpi",
+      "east": "edunumberpi"
+    },
+    "sound": "stone"
+  },
+  "mcedu:edunumber_subtract": {
+    "textures": {
+      "up": "edunumbersubtract",
+      "down": "edunumbersubtract",
+      "south": "edunumbersubtract",
+      "north": "edunumbersubtract",
+      "west": "edunumbersubtract",
+      "east": "edunumbersubtract"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_border": {
+    "textures": {
+      "up": "blockBorder",
+      "down": "blockBorder",
+      "south": "blockBorder",
+      "north": "blockBorder",
+      "west": "blockBorder",
+      "east": "blockBorder"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_build_allow": {
+    "textures": {
+      "up": "blockBuildAllow",
+      "down": "blockBuildAllow",
+      "south": "blockBuildAllow",
+      "north": "blockBuildAllow",
+      "west": "blockBuildAllow",
+      "east": "blockBuildAllow"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_build_disallow": {
+    "textures": {
+      "up": "blockBuildDisallow",
+      "down": "blockBuildDisallow",
+      "south": "blockBuildDisallow",
+      "north": "blockBuildDisallow",
+      "west": "blockBuildDisallow",
+      "east": "blockBuildDisallow"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_dialog_message": {
+    "textures": {
+      "up": "blockDialogMessage",
+      "down": "blockDialogMessage",
+      "south": "blockDialogMessage",
+      "north": "blockDialogMessage",
+      "west": "blockDialogMessage",
+      "east": "blockDialogMessage"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_foundation": {
+    "textures": {
+      "up": "blockFoundation",
+      "down": "blockFoundation",
+      "south": "blockFoundation",
+      "north": "blockFoundation",
+      "west": "blockFoundation",
+      "east": "blockFoundation"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_home": {
+    "textures": {
+      "up": "blockHome",
+      "down": "blockHome",
+      "south": "blockHome",
+      "north": "blockHome",
+      "west": "blockHome",
+      "east": "blockHome"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_info_sign": {
+    "textures": {
+      "up": "blockInfoSign",
+      "down": "blockInfoSign",
+      "south": "blockInfoSign",
+      "north": "blockInfoSign",
+      "west": "blockInfoSign",
+      "east": "blockInfoSign"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_quiz": {
+    "textures": {
+      "up": "blockQuiz",
+      "down": "blockQuiz",
+      "south": "blockQuiz",
+      "north": "blockQuiz",
+      "west": "blockQuiz",
+      "east": "blockQuiz"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_spawn": {
+    "textures": {
+      "up": "blockSpawn",
+      "down": "blockSpawn",
+      "south": "blockSpawn",
+      "north": "blockSpawn",
+      "west": "blockSpawn",
+      "east": "blockSpawn"
+    },
+    "sound": "stone"
+  },
+  "mcedu:block_steppe_dirt": {
+    "textures": {
+      "up": "blockSteppeDirt",
+      "down": "blockSteppeDirt",
+      "south": "blockSteppeDirt",
+      "north": "blockSteppeDirt",
+      "west": "blockSteppeDirt",
+      "east": "blockSteppeDirt"
+    },
+    "sound": "grass"
+  },
+  "mcedu:block_steppe_sand": {
+    "textures": {
+      "up": "blockSteppeSand",
+      "down": "blockSteppeSand",
+      "south": "blockSteppeSand",
+      "north": "blockSteppeSand",
+      "west": "blockSteppeSand",
+      "east": "blockSteppeSand"
+    },
+    "sound": "sand"
+  },
+  "mcedu:block_teleport": {
+    "textures": {
+      "up": "blockTeleport",
+      "down": "blockTeleport",
+      "south": "blockTeleport",
+      "north": "blockTeleport",
+      "west": "blockTeleport",
+      "east": "blockTeleport"
+    },
+    "sound": "stone"
+  },
+  "minceraft:chest_locked_aprilfools_super_old_legacy_we_should_not_even_have_this": {
+    "textures": {
+      "up": "null",
+      "down": "null",
+      "south": "null",
+      "north": "null",
+      "west": "null",
+      "east": "null"
+    },
+    "sound": "wood"
+  },
+  "minceraft:test_block_accept": {
+    "textures": {
+      "up": "test_block_accept",
+      "down": "test_block_accept",
+      "south": "test_block_accept",
+      "north": "test_block_accept",
+      "west": "test_block_accept",
+      "east": "test_block_accept"
+    },
+    "sound": "stone"
+  },
+  "minceraft:test_block_fail": {
+    "textures": {
+      "up": "test_block_fail",
+      "down": "test_block_fail",
+      "south": "test_block_fail",
+      "north": "test_block_fail",
+      "west": "test_block_fail",
+      "east": "test_block_fail"
+    },
+    "sound": "stone"
+  },
+  "minceraft:test_block_log": {
+    "textures": {
+      "up": "test_block_log",
+      "down": "test_block_log",
+      "south": "test_block_log",
+      "north": "test_block_log",
+      "west": "test_block_log",
+      "east": "test_block_log"
+    },
+    "sound": "stone"
+  },
+  "minceraft:test_block_start": {
+    "textures": {
+      "up": "test_block_start",
+      "down": "test_block_start",
+      "south": "test_block_start",
+      "north": "test_block_start",
+      "west": "test_block_start",
+      "east": "test_block_start"
+    },
+    "sound": "stone"
+  },
+  "minceraft:test_instance_block": {
+    "textures": {
+      "up": "test_instance_block",
+      "down": "test_instance_block",
+      "south": "test_instance_block",
+      "north": "test_instance_block",
+      "west": "test_instance_block",
+      "east": "test_instance_block"
+    },
+    "sound": "stone"
+  },
+  "mcearth:rainbow_wool": {
+    "textures": {
+      "up": "rainbow_wool_2",
+      "down": "rainbow_wool_3",
+      "south": "rainbow_wool_red",
+      "north": "rainbow_wool_purple",
+      "west": "rainbow_wool_4",
+      "east": "rainbow_wool"
+    },
+    "sound": "cloth"
+  },
+  "mcearth:rainbow_carpet": {
+    "sound": "cloth"
+  },
+  "mcearth:ruby_block": {
+    "textures": {
+      "up": "ruby_block",
+      "down": "ruby_block",
+      "south": "ruby_block",
+      "north": "ruby_block",
+      "west": "ruby_block",
+      "east": "ruby_block"
+    },
+    "sound": "stone"
+  },
+  "minceraft:six_side_piston": {
+    "textures": {
+      "up": "six_side_piston",
+      "down": "six_side_piston",
+      "south": "six_side_piston",
+      "north": "six_side_piston",
+      "west": "six_side_piston",
+      "east": "six_side_piston"
+    },
+    "sound": "stone"
+  },
+  "minceraft:six_side_sticky_piston": {
+    "textures": {
+      "up": "six_side_sticky_piston",
+      "down": "six_side_sticky_piston",
+      "south": "six_side_sticky_piston",
+      "north": "six_side_sticky_piston",
+      "west": "six_side_sticky_piston",
+      "east": "six_side_sticky_piston"
+    },
+    "sound": "stone"
+  },
+  "minceraft:wax_block": {
+    "textures": {
+      "up": "wax_block",
+      "down": "wax_block",
+      "south": "wax_block",
+      "north": "wax_block",
+      "west": "wax_block",
+      "east": "wax_block"
+    },
+    "sound": "stone"
+  },
+  "minceraft:sculk_jaw": {
+    "textures": {
+      "up": "sculk_jaw",
+      "down": "sculk_jaw",
+      "south": "sculk_jaw",
+      "north": "sculk_jaw",
+      "west": "sculk_jaw",
+      "east": "sculk_jaw"
+    },
+    "sound": "stone"
+  },
+  "minceraft:sculk_jaw_2": {
+    "textures": {
+      "up": "sculk_jaw_2",
+      "down": "sculk_jaw_2",
+      "south": "sculk_jaw_2",
+      "north": "sculk_jaw_2",
+      "west": "sculk_jaw_2",
+      "east": "sculk_jaw_2"
+    },
+    "sound": "stone"
+  },
+  "minceraft:coarse_dirt": {
+    "textures": {
+      "up": "coarse_dirt_old",
+      "down": "coarse_dirt_old",
+      "south": "coarse_dirt_old",
+      "north": "coarse_dirt_old",
+      "west": "coarse_dirt_old",
+      "east": "coarse_dirt_old"
+    },
+    "sound": "grass"
+  },
+  "minceraft:six_side_bone_block": {
+    "textures": {
+      "up": "six_side_bone_block",
+      "down": "six_side_bone_block",
+      "south": "six_side_bone_block",
+      "north": "six_side_bone_block",
+      "west": "six_side_bone_block",
+      "east": "six_side_bone_block"
+    },
+    "sound": "stone"
+  },
+  "minceraft:six_side_hay_bale": {
+    "textures": {
+      "up": "six_side_hay_bale",
+      "down": "six_side_hay_bale",
+      "south": "six_side_hay_bale",
+      "north": "six_side_hay_bale",
+      "west": "six_side_hay_bale",
+      "east": "six_side_hay_bale"
+    },
+    "sound": "stone"
+  },
+  "minceraft:six_side_purpur_pillar": {
+    "textures": {
+      "up": "six_side_purpur_pillar",
+      "down": "six_side_purpur_pillar",
+      "south": "six_side_purpur_pillar",
+      "north": "six_side_purpur_pillar",
+      "west": "six_side_purpur_pillar",
+      "east": "six_side_purpur_pillar"
+    },
+    "sound": "stone"
+  },
+  "minceraft:six_side_quartz_pillar": {
+    "textures": {
+      "up": "six_side_quartz_pillar",
+      "down": "six_side_quartz_pillar",
+      "south": "six_side_quartz_pillar",
+      "north": "six_side_quartz_pillar",
+      "west": "six_side_quartz_pillar",
+      "east": "six_side_quartz_pillar"
+    },
+    "sound": "stone"
+  },
+  "minceraft:dead_coral_block": {
+    "textures": {
+      "up": "dead_coral_block",
+      "down": "dead_coral_block",
+      "south": "dead_coral_block",
+      "north": "dead_coral_block",
+      "west": "dead_coral_block",
+      "east": "dead_coral_block"
+    },
+    "sound": "stone"
+  },
+  "minceraft:grass_carried": {
+    "textures": {
+      "up": "grass_carried",
+      "down": "grass_carried",
+      "south": "grass_carried",
+      "north": "grass_carried",
+      "west": "grass_carried",
+      "east": "grass_carried"
+    },
+    "sound": "stone"
+  },
+  "minceraft:leaves_carried": {
+    "textures": {
+      "up": "leaves_carried",
+      "down": "leaves_carried",
+      "south": "leaves_carried",
+      "north": "leaves_carried",
+      "west": "leaves_carried",
+      "east": "leaves_carried"
+    },
+    "sound": "stone"
+  },
+  "minceraft:infinite_lava": {
+    "textures": {
+      "up": "infinite_lava",
+      "down": "infinite_lava",
+      "south": "infinite_lava",
+      "north": "infinite_lava",
+      "west": "infinite_lava",
+      "east": "infinite_lava"
+    },
+    "sound": "stone"
+  },
+  "minceraft:infinite_water": {
+    "textures": {
+      "up": "infinite_water",
+      "down": "infinite_water",
+      "south": "infinite_water",
+      "north": "infinite_water",
+      "west": "infinite_water",
+      "east": "infinite_water"
+    },
+    "sound": "stone"
+  },
+  "minceraft:faceless_jack_o_lantern": {
+    "textures": {
+      "up": "faceless_jack_o_lantern_top",
+      "down": "faceless_jack_o_lantern_top",
+      "south": "faceless_jack_o_lantern_side",
+      "north": "faceless_jack_o_lantern_side",
+      "west": "faceless_jack_o_lantern_side",
+      "east": "faceless_jack_o_lantern_side"
+    },
+    "sound": "stone"
+  },
+  "minceraft:seamless_smooth_stone_double_slab": {
+    "textures": {
+      "up": "seamless_smooth_stone_double_slab",
+      "down": "seamless_smooth_stone_double_slab",
+      "south": "seamless_smooth_stone_double_slab",
+      "north": "seamless_smooth_stone_double_slab",
+      "west": "seamless_smooth_stone_double_slab",
+      "east": "seamless_smooth_stone_double_slab"
+    },
+    "sound": "stone"
+  },
+  "minceraft:null_classic": {
+    "textures": {
+      "up": "null_classic",
+      "down": "null_classic",
+      "south": "null_classic",
+      "north": "null_classic",
+      "west": "null_classic",
+      "east": "null_classic"
+    },
+    "sound": "stone"
+  },
+  "mcearth:buttercup_block": {
+    "sound": "grass"
+  },
+  "mcearth:pink_daisy_block": {
+    "sound": "grass"
+  },
+  "minceraft:one_rose_block": {
+    "sound": "grass"
+  },
+  "minceraft:one_peony_block": {
+    "sound": "grass"
+  },
+  "minceraft:blue_rose_block": {
+    "sound": "grass"
+  },
+  "netease:micro_block": {
+    "sound": "stone",
+    "render_layer": "blend"
+  },
+  "minceraft:blue_ring": {
+    "sound": "stone",
+    "render_layer": "blend"
+  },
+  "minceraft:green_ring": {
+    "sound": "stone",
+    "render_layer": "blend"
+  },
+  "minceraft:yellow_ring": {
+    "sound": "stone",
+    "render_layer": "blend"
+  },
+  "minceraft:shrub_block": {
+    "sound": "grass"
+  },
+  "minceraft:dirt_slab": {
+    "sound": "grass"
+  },
+  "minceraft:dirt_upper_slab": {
+    "sound": "grass"
+  },
+  "minceraft:snow_mycelium": {
+    "sound": "grass"
+  },
+  "minceraft:sponge": {
+    "sound": "grass"
+  },
+  "minceraft:wooden_slab": {
+    "sound": "wood"
+  },
+  "minceraft4k:4k_dirt_2": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_3": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_6": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_9": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_10": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_11": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_12": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_13": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_14": {
+    "sound": "grass"
+  },
+  "minceraft4k:4k_dirt_15": {
+    "sound": "grass"
+  },
+  "minceraft:black_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:blue_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:brown_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:cyan_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:gray_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:green_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:light_blue_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:light_gray_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:lime_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:magenta_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:orange_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:pink_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:purple_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:red_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:white_cloth": {
+    "sound": "cloth"
+  },
+  "minceraft:yellow_cloth": {
+    "sound": "cloth"
+  }
+}
