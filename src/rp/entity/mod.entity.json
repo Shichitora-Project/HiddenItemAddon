@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minceraft:mod",
+      "materials": {
+        "default": "mod"
+      },
+      "textures": {
+        "default": "textures/entity/mod"
+      },
+      "geometry": {
+        "default": "geometry.mod"
+      },
+      "render_controllers": [ "controller.render.mod" ]
+    }
+  }
+}

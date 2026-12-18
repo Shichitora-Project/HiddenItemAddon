@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minceraft:hoglin_meat_cooked",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "minceraft:hoglin_meat_cooked",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

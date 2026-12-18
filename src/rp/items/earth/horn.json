@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mcearth:horn",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "mcearth:horn",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

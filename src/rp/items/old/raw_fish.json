@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minceraft:raw_fish",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "raw_fish",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

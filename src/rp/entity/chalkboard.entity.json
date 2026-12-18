@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minceraft:chalkboard",
+      "materials": {
+        "default": "mod"
+      },
+      "textures": {
+        "default": "textures/entity/chalkboard"
+      },
+      "geometry": {
+        "default": "geometry.chalkboard"
+      },
+      "render_controllers": [ "controller.render.chalkboard" ]
+    }
+  }
+}

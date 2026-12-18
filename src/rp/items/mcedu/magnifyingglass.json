@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mcedu:block_inspector",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "mcedu:block_inspector",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

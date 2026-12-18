@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "item:spruce_door",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "item:spruce_door",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

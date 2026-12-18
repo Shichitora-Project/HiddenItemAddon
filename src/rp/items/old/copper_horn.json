@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minceraft:copper_horn",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "minceraft:copper_horn",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

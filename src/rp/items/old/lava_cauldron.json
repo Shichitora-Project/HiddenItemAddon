@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minceraft:lava_cauldron",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "minceraft:lava_cauldron",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

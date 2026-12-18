@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mcearth:bucket_of_mud",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "mcearth:bucket_of_mud",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

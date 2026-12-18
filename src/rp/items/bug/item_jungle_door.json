@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "item:jungle_door",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "item:jungle_door",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

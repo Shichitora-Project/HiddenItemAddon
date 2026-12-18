@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "item:egg",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "item:egg",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

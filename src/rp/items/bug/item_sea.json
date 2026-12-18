@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "item:sea",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "item:sea",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

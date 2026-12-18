@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mcearth:rainbow_bed",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "mcearth:rainbow_bed",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

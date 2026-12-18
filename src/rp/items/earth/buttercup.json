@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mcearth:buttercup",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "mcearth:buttercup",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "item:mangrove_door",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "item:mangrove_door",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}

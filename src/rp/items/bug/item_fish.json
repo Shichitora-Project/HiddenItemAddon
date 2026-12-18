@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "item:fish",
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:icon": "item:fish",
+      "minecraft:render_offsets": "miscellaneous"
+    }
+  }
+}
