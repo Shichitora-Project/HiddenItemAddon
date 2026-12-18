@@ -1,0 +1,43 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "minceraft:sponge",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.sponge.name",
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.block"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "old_sponge",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:movable": {
+        "movement_type": "popped"
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking",
+            "can_contain_liquid": true
+          }
+        ]
+      }
+    }
+  }
+}

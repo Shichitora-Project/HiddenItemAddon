@@ -1,0 +1,67 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "minceraft:snow_mycelium",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.block",
+        "culling": "sctr:culling.block",
+        "uv_lock": ["locked_bone"]
+      },
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "snow_mycelium_top",
+          "render_method": "blend"
+        },
+        "down": {
+          "texture": "coarse_dirt_old",
+          "render_method": "blend"
+        },
+        "*": {
+          "texture": "snow_mycelium_side",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:movable": {
+        "movement_type": "popped"
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking",
+            "can_contain_liquid": true
+          }
+        ]
+      },
+      "minecraft:item_visual": {
+        "geometry": {
+          "identifier": "geometry.block"
+        },
+        "material_instances": {
+          "up": {
+            "texture": "snow_mycelium_top",
+            "render_method": "blend"
+          },
+          "*": {
+            "texture": "micro",
+            "render_method": "blend"
+          }
+        }
+      }
+    }
+  }
+}

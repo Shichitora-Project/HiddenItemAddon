@@ -1,0 +1,38 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "minceraft:one_peony_block",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:embedded_visual": {
+        "geometry": "minecraft:geometry.cross",
+        "material_instances": {
+          "*": {
+            "texture": "one_peony_flower",
+            "render_method": "blend"
+          }
+        }
+      },
+      "minecraft:flower_pottable": {},
+      "minecraft:flammable": true,
+      "minecraft:loot": "loot_tables/blocks/one_peony.json",
+      "minecraft:geometry": "minecraft:geometry.cross",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "one_peony_flower",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [-4, 0, -4],
+        "size": [8, 10, 8]
+      },
+      "minecraft:light_emission": 0
+    }
+  }
+}
