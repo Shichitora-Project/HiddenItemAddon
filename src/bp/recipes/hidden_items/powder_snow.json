@@ -1,0 +1,22 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:powder_snow"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "P"
+        ],
+        "key": {
+          "P": {
+            "item": "minecraft:powder_snow_bucket"
+          }
+        },
+        "result": {
+          "item": "minecraft:powder_snow",
+          "count": 1
+        }
+      }
+    }
+    

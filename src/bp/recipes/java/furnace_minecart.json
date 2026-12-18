@@ -1,0 +1,26 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minceraft:furnace_minecart"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "F",
+          "M"
+        ],
+        "key": {
+          "F": {
+            "item": "minecraft:furnace"
+          },
+          "M": {
+            "item": "minecraft:minecart"
+          }
+        },
+        "result": {
+          "item": "minceraft:furnace_minecart",
+          "count": 1
+        }
+      }
+    }
+    

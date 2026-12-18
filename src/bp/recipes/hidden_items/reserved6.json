@@ -1,0 +1,25 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:reserved6"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "DF"
+        ],
+        "key": {
+          "D": {
+            "item": "minecraft:dirt"
+          },
+          "F": {
+            "item": "minecraft:flint_and_steel"
+          }
+        },
+        "result": {
+          "item": "minecraft:reserved6",
+          "count": 1
+        }
+      }
+    }
+    

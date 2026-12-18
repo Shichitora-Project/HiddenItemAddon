@@ -1,0 +1,26 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:client_reqest_placeholder_block"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "D",
+          "G"
+        ],
+        "key": {
+          "D": {
+            "item": "minecraft:dirt"
+          },
+          "G": {
+            "item": "minecraft:glass"
+          }
+        },
+        "result": {
+          "item": "minecraft:client_reqest_placeholder_block",
+          "count": 1
+        }
+      }
+    }
+    

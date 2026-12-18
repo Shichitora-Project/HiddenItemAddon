@@ -1,0 +1,12 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_brewing_mix": {
+    "description": {
+      "identifier": "sctr:haste_potion"
+    },
+    "tags": ["brewing_stand"],
+    "input": "minecraft:potion",
+    "reagent": "minecraft:iron_pickaxe",
+    "output": "sctr:haste_potion"
+  }
+}

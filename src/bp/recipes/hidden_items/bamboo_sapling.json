@@ -1,0 +1,22 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:bamboo_sapling"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "O"
+        ],
+        "key": {
+          "O": {
+            "item": "minecraft:bamboo"
+          }
+        },
+        "result": {
+          "item": "minecraft:bamboo_sapling",
+          "count": 1
+        }
+      }
+    }
+    

@@ -1,0 +1,27 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "mcearth:bucket_of_mud"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "DBD",
+          "DDD",
+          "DDD"
+        ],
+        "key": {
+          "D": {
+            "item": "minecraft:dirt"
+          },
+          "B": {
+            "item": "minecraft:water_bucket"
+          }
+        },
+        "result": {
+          "item": "mcearth:bucket_of_mud",
+          "count": 1
+        }
+      }
+    }
+    

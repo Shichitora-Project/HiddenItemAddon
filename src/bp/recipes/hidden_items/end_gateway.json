@@ -1,0 +1,27 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:end_gateway"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          " D ",
+          "DED",
+          " D "
+        ],
+        "key": {
+          "D": {
+            "item": "minecraft:deepslate"
+          },
+          "E": {
+            "item": "minecraft:ender_eye"
+          }
+        },
+        "result": {
+          "item": "minecraft:end_gateway",
+          "count": 1
+        }
+      }
+    }
+    

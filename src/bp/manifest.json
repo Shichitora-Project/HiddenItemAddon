@@ -1,0 +1,64 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "隠しアイテムアドオンBP | v2.3.1",
+        "description": "Minecraftの隠し要素を全て楽しむことができるようにするアドオン\n制作者：七虎なる\nサポートしている別アドオン：Another Furniture Add-onおよびMusic on the Move Add-on",
+        "uuid": "fb16d712-6c31-478c-81bd-1eed72b8e578",
+        "version": [
+            2,
+            3,
+            1
+        ],
+        "min_engine_version": [
+            1,
+            26,
+            50
+        ],
+        "vanilla": [
+            1,
+            12,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "7a108669-7f35-4f59-b860-3f076d92bb46",
+            "version": [
+                2,
+                3,
+                1
+            ],
+            "description": "Minecraftの隠し要素を全て楽しむことができるようにするアドオン\n制作者：七虎なる\nサポートしている別アドオン：Another Furniture Add-onおよびMusic on the Move Add-on"
+        },
+        {
+            "type": "script",
+            "language": "javascript",
+            "uuid": "580b32f2-c1f9-496c-b58e-a8cbe040fce8",
+            "version": [
+                2,
+                3,
+                1
+            ],
+            "entry": "scripts/main.js",
+            "description": ""
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "88635ec9-572e-4b1b-9650-98e610b8feb3",
+            "version": [
+                2,
+                3,
+                1
+            ]
+        },
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.11.0"
+        }
+    ],
+    "metadata": {
+        "product_type": "addon"
+    }
+}

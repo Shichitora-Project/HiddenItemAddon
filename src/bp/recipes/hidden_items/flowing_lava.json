@@ -1,0 +1,22 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:flowing_lava"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "LL"
+        ],
+        "key": {
+          "L": {
+            "item": "minecraft:lava_bucket"
+          }
+        },
+        "result": {
+          "item": "minecraft:flowing_lava",
+          "count": 1
+        }
+      }
+    }
+    

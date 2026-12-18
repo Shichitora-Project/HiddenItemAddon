@@ -1,0 +1,22 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:lit_deepslate_redstone_ore"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "O"
+        ],
+        "key": {
+          "O": {
+            "item": "minecraft:deepslate_redstone_ore"
+          }
+        },
+        "result": {
+          "item": "minecraft:lit_deepslate_redstone_ore",
+          "count": 1
+        }
+      }
+    }
+    

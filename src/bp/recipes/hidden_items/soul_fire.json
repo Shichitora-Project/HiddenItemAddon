@@ -1,0 +1,26 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:soul_fire"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "F",
+          "S"
+        ],
+        "key": {
+          "S": {
+            "item": "minecraft:soul_soil"
+          },
+          "F": {
+            "item": "minecraft:flint_and_steel"
+          }
+        },
+        "result": {
+          "item": "minecraft:soul_fire",
+          "count": 1
+        }
+      }
+    }
+    

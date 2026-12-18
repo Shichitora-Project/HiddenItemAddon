@@ -1,0 +1,12 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:recipe_brewing_mix": {
+    "description": {
+      "identifier": "sctr:trial_omen_potion"
+    },
+    "tags": ["brewing_stand"],
+    "input": "minecraft:potion",
+    "reagent": "minecraft:copper_block",
+    "output": "sctr:trial_omen_potion"
+  }
+}

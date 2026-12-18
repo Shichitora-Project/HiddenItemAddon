@@ -1,0 +1,24 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "mcearth:ruby_block"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "RRR",
+          "RRR",
+          "RRR"
+        ],
+        "key": {
+          "R": {
+            "item": "mcearth:earth_ruby"
+          }
+        },
+        "result": {
+          "item": "mcearth:ruby_block",
+          "count": 1
+        }
+      }
+    }
+    

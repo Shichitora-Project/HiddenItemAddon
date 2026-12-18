@@ -1,0 +1,22 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "mcearth:rainbow_carpet"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "WW"
+        ],
+        "key": {
+          "W": {
+            "item": "mcearth:rainbow_wool"
+          }
+        },
+        "result": {
+          "item": "mcearth:rainbow_carpet",
+          "count": 1
+        }
+      }
+    }
+    

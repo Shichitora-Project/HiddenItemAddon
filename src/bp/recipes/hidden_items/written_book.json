@@ -1,0 +1,22 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:written_book"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "W"
+        ],
+        "key": {
+          "W": {
+            "item": "minecraft:writable_book"
+          }
+        },
+        "result": {
+          "item": "minecraft:written_book",
+          "count": 1
+        }
+      }
+    }
+    

@@ -1,0 +1,22 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:unknown"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "DDD"
+        ],
+        "key": {
+          "D": {
+            "item": "minecraft:dirt"
+          }
+        },
+        "result": {
+          "item": "minecraft:unknown",
+          "count": 1
+        }
+      }
+    }
+    

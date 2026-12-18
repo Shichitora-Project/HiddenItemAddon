@@ -1,0 +1,25 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:moving_block"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "PS"
+        ],
+        "key": {
+          "P": {
+            "item": "minecraft:piston"
+          },
+          "S": {
+            "item": "minecraft:sticky_piston"
+          }
+        },
+        "result": {
+          "item": "minecraft:moving_block",
+          "count": 1
+        }
+      }
+    }
+    

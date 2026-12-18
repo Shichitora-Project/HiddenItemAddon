@@ -1,0 +1,22 @@
+    {
+      "format_version": 1.16.0,
+      "minecraft:recipe_shaped": {
+        "description": {
+          "identifier": "minecraft:water"
+        },
+        "tags": [ "crafting_table" ],
+        "pattern": [
+          "W"
+        ],
+        "key": {
+          "W": {
+            "item": "minecraft:water_bucket"
+          }
+        },
+        "result": {
+          "item": "minecraft:water",
+          "count": 1
+        }
+      }
+    }
+    
