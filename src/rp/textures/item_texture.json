@@ -1,0 +1,280 @@
+{
+  "texture_data": {
+    "editor_comment": {
+      "textures": "textures/items/editor/comment_item"
+    },
+    "netease:partner_ball": {
+      "textures": "textures/items/mccn/partner_ball"
+    },
+    "netease:partner_ball_summoned": {
+      "textures": "textures/items/mccn/partner_ball_summoned"
+    },
+    "netease:partner_ball_dismissed": {
+      "textures": "textures/items/mccn/partner_ball_dismissed"
+    },
+    "photo_item": {
+      "textures": "textures/items/mcee/photo_item"
+    },
+    "beaker_brown": {
+      "textures": "textures/items/edu_uc/beaker_brown.png"
+    },
+    "beaker_dark_grey": {
+      "textures": "textures/items/edu_uc/beaker_dark_grey.png"
+    },
+    "beaker_green": {
+      "textures": "textures/items/edu_uc/beaker_green.png"
+    },
+    "beaker_indigo": {
+      "textures": "textures/items/edu_uc/beaker_indigo.png"
+    },
+    "beaker_light_grey": {
+      "textures": "textures/items/edu_uc/beaker_light_grey.png"
+    },
+    "beaker_orange": {
+      "textures": "textures/items/edu_uc/beaker_orange.png"
+    },
+    "beaker_purple": {
+      "textures": "textures/items/edu_uc/beaker_purple.png"
+    },
+    "beaker_red": {
+      "textures": "textures/items/edu_uc/beaker_red.png"
+    },
+    "flask_black": {
+      "textures": "textures/items/edu_uc/flask_black.png"
+    },
+    "flask_brown": {
+      "textures": "textures/items/edu_uc/flask_brown.png"
+    },
+    "flask_clear": {
+      "textures": "textures/items/edu_uc/flask_clear.png"
+    },
+    "flask_dark_grey": {
+      "textures": "textures/items/edu_uc/flask_dark_grey.png"
+    },
+    "flask_green": {
+      "textures": "textures/items/edu_uc/flask_green.png"
+    },
+    "flask_indigo": {
+      "textures": "textures/items/edu_uc/flask_indigo.png"
+    },
+    "flask_light_grey": {
+      "textures": "textures/items/edu_uc/flask_light_grey.png"
+    },
+    "flask_orange": {
+      "textures": "textures/items/edu_uc/flask_orange.png"
+    },
+    "flask_purple": {
+      "textures": "textures/items/edu_uc/flask_purple.png"
+    },
+    "flask_red": {
+      "textures": "textures/items/edu_uc/flask_red.png"
+    },
+    "flask_white": {
+      "textures": "textures/items/edu_uc/flask_white.png"
+    },
+    "flask_yellow": {
+      "textures": "textures/items/edu_uc/flask_yellow.png"
+    },
+    "jar_dark_grey": {
+      "textures": "textures/items/edu_uc/jar_dark_grey.png"
+    },
+    "jar_green": {
+      "textures": "textures/items/edu_uc/jar_green.png"
+    },
+    "jar_indigo": {
+      "textures": "textures/items/edu_uc/jar_indigo.png"
+    },
+    "jar_light_grey": {
+      "textures": "textures/items/edu_uc/jar_light_grey.png"
+    },
+    "jar_orange": {
+      "textures": "textures/items/edu_uc/jar_orange.png"
+    },
+    "jar_purple": {
+      "textures": "textures/items/edu_uc/jar_purple.png"
+    },
+    "jar_red": {
+      "textures": "textures/items/edu_uc/jar_red.png"
+    },
+    "jar_yellow": {
+      "textures": "textures/items/edu_uc/jar_yellow.png"
+    },
+    "one_rose": {
+      "textures": "textures/items/old/one_rose.png"
+    },
+    "invisiblebedrock_1": {
+      "textures": "textures/items/old/invisiblebedrock_1.png"
+    },
+    "invisiblebedrock_2": {
+      "textures": "textures/items/old/invisiblebedrock_2.png"
+    },
+    "invisiblebedrock_3": {
+      "textures": "textures/items/old/invisiblebedrock_3.png"
+    },
+    "invisiblebedrock_4": {
+      "textures": "textures/items/old/invisiblebedrock_4.png"
+    },
+    "invisiblebedrock_5": {
+      "textures": "textures/items/old/invisiblebedrock_5.png"
+    },
+    "invisiblebedrock_6": {
+      "textures": "textures/items/old/invisiblebedrock_6.png"
+    },
+    "one_peony": {
+      "textures": "textures/items/old/one_peony.png"
+    },
+    "blue_rose": {
+      "textures": "textures/items/old/blue_rose.png"
+    },
+    "old_cactus": {
+      "textures": "textures/items/old/old_cactus.png"
+    },
+    "yellow_flower_bug": {
+      "textures": "textures/items/bug/yellow_flower_bug.png"
+    },
+    "mod_item": {
+      "textures": "textures/items/mccn/mod_item.png"
+    },
+    "mod_armor": {
+      "textures": "textures/items/mccn/mod_armor.png"
+    },
+    "item:copper": {
+      "textures": "textures/items/bug/item_copper"
+    },
+    "item:gold": {
+      "textures": "textures/items/bug/item_gold"
+    },
+    "item:egg": {
+      "textures": "textures/items/bug/egg_item"
+    },
+    "item:sea": {
+      "textures": "textures/items/bug/sea"
+    },
+    "item:fish": {
+      "textures": "textures/items/bug/fish"
+    },
+    "item:pearl": {
+      "textures": "textures/items/bug/pearl"
+    },
+    "item:shovel": {
+      "textures": "textures/items/bug/shovel"
+    },
+    "item:light_block": {
+      "textures": "textures/items/bug/light_block"
+    },
+    "item:wooden_door": {
+      "textures": "textures/items/bug/door_wooden_upper"
+    },
+    "item:acacia_door": {
+      "textures": "textures/items/bug/door_acacia_upper"
+    },
+    "item:birch_door": {
+      "textures": "textures/items/bug/door_birch_upper"
+    },
+    "item:crimson_door": {
+      "textures": "textures/items/bug/door_crimson_upper"
+    },
+    "item:dark_oak_door": {
+      "textures": "textures/items/bug/door_dark_oak_upper"
+    },
+    "item:iron_door": {
+      "textures": "textures/items/bug/door_iron_upper"
+    },
+    "item:jungle_door": {
+      "textures": "textures/items/bug/door_jungle_upper"
+    },
+    "item:mangrove_door": {
+      "textures": "textures/items/bug/door_mangrove_upper"
+    },
+    "item:spruce_door": {
+      "textures": "textures/items/bug/door_spruce_upper"
+    },
+    "item:warped_door": {
+      "textures": "textures/items/bug/door_warped_upper"
+    },
+    "old_nether_sprouts": {
+      "textures": "textures/items/bug/nether_sprouts_foxegg"
+    },
+    "minceraft:furnace_minecart": {
+      "textures": "textures/items/mcje/furnace_minecart"
+    },
+    "minceraft:knowledge_book": {
+      "textures": "textures/items/mcje/knowledge_book"
+    },
+    "minceraft:copper_horn": {
+      "textures": "textures/items/old/copper_horn"
+    },
+    "minceraft:ruby": {
+      "textures": "textures/items/old/ruby"
+    },
+    "mcedu:block_inspector": {
+      "textures": "textures/items/mcedu/magnifyingglass"
+    },
+    "minceraft:debug_fourj_item": {
+      "textures": "textures/items/mclce/debug_fourj_item"
+    },
+    "spawn_egg_spawn": {
+      "textures": "textures/items/bug/spawn"
+    },
+    "spawn_egg_mask": {
+      "textures": "textures/items/bug/mask"
+    },
+    "minceraft:lava_cauldron": {
+      "textures": "textures/items/old/lavaCauldron"
+    },
+    "item:chain": {
+      "textures": "textures/items/bug/chain"
+    },
+    "minceraft:hoglin_meat_cooked": {
+      "textures": "textures/items/nouse/hoglin_meat_cooked"
+    },
+    "minceraft:hoglin_meat_raw": {
+      "textures": "textures/items/nouse/hoglin_meat_raw"
+    },
+    "mcearth:earth_ruby": {
+      "textures": "textures/items/earth/earth_ruby"
+    },
+    "mcearth:horn": {
+      "textures": "textures/items/earth/horn"
+    },
+    "mcearth:bucket_of_mud": {
+      "textures": "textures/items/earth/bucket_of_mud"
+    },
+    "mcearth:fancy_feather": {
+      "textures": "textures/items/earth/fancy_feather"
+    },
+    "mcearth:rainbow_bed": {
+      "textures": "textures/items/earth/rainbow_bed"
+    },
+    "mcearth:pink_daisy": {
+      "textures": "textures/items/earth/pink_daisy"
+    },
+    "mcearth:buttercup": {
+      "textures": "textures/items/earth/buttercup"
+    },
+    "spawn_egg_firefly": {
+      "textures": "textures/items/old/firefly_spawn_egg"
+    },
+    "sctr:custom_potion": {
+      "textures": "textures/items/custom/custom_potion"
+    },
+    "minceraft:crystallized_honey": {
+      "textures": "textures/items/nouse/crystallized_honey"
+    },
+    "minceraft:shrub_lce": {
+      "textures": "textures/items/mclce/shrub_lce"
+    },
+    "hidden_spawn_egg": {
+      "textures": "textures/items/bug/black_egg"
+    },
+    "raw_fish": {
+      "textures": "textures/items/old/raw_fish"
+    },
+    "cooked_fish": {
+      "textures": "textures/items/old/cooked_fish"
+    },
+    "minceraft:quiver": {
+      "textures": "textures/items/old/quiver"
+    }
+  }
+}
