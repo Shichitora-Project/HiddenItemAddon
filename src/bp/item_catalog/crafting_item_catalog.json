@@ -9218,6 +9218,7 @@
                             "editor:ruler_idle_spawn_egg",
                             "editor:ruler_pointer_selected_spawn_egg",
                             "editor:comment_entity_spawn_egg",
+                            "editor:comment_entity_default_spawn_egg",
                             "editor:comment_entity_old_spawn_egg",
                             "netease:pet_spawn_egg",
                             "minceraft:mod_spawn_egg",
